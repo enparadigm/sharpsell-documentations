@@ -6,7 +6,24 @@ slug: 'android_version_details'
 
 ## Android Versions - An overview
 
-<img src="/img/android_versions.png" width="500"/>
+| Platform Version | API Level | VERSION_CODE |
+| --- | --- | --- |
+| Android 16 | 36 | BAKLAVA |
+| Android 15 | 35 | VANILLA_ICE_CREAM |
+| Android 14 | 34 | UPSIDE_DOWN_CAKE |
+| Android 13 | 33 | TIRAMISU |
+| Android 12 | 32 | S_V2 |
+| | 31 | S |
+| Android 11 | 30 | R |
+| Android 10 | 29 | Q |
+| Android 9 | 28 | P |
+| Android 8.1 | 27 | O_MR1 |
+| Android 8.0 | 26 | O |
+| Android 7.1.1, Android 7.1 | 25 | N_MR1 |
+| Android 7.0 | 24 | N |
+| Android 6.0 | 23 | M |
+| Android 5.1 | 22 | LOLLIPOP_MR1 |
+| Android 5.0 | 21 | LOLLIPOP |
 
 ## Frequently Asked Questions
 
