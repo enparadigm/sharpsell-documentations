@@ -17,6 +17,11 @@ const sidebars = {
     "intro",
     {
       type: "category",
+      label: "SCORM in Sharpsell",
+      items: ["scorm/guidelines"],
+    },
+    {
+      type: "category",
       label: "SDK Documentation",
       items: [
         {
